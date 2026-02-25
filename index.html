@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fool's Cup</title>
+  <link rel="manifest" href="manifest.json"/>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Fool's Cup" class="logo"/>
+    <h1>Fool's Cup</h1>
+  </header>
+
+  <nav>
+    <button onclick="showTab('day1')">Day 1</button>
+    <button onclick="showTab('day2')">Day 2</button>
+    <button onclick="showTab('overall')">Overall</button>
+  </nav>
+
+  <main>
+    <section id="day1" class="tab active">
+      <h2>Day 1 – Las Colinas – Better Ball / 3v3</h2>
+      <div id="day1-matches"></div>
+    </section>
+
+    <section id="day2" class="tab">
+      <h2>Day 2 – El Campeon – 1v1</h2>
+      <div id="day2-matches"></div>
+    </section>
+
+    <section id="overall" class="tab">
+      <h2>Overall Standings</h2>
+      <div id="overall-score"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
