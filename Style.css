@@ -1,0 +1,12 @@
+body{font-family:Arial,sans-serif;margin:0;padding:0;background:#f8f8f8}
+header{text-align:center;background:#c8102e;color:white;padding:10px}
+.logo{max-width:120px}
+h1{margin:5px}
+nav{display:flex;justify-content:center;gap:10px;margin:10px}
+nav button{padding:10px 20px;font-size:16px;cursor:pointer}
+.tab{display:none;padding:15px}
+.tab.active{display:block}
+.match{margin:15px 0;padding:12px;background:white;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
+.team{font-weight:bold}
+.score{font-size:1.2em}
+.winner{color:green;font-weight:bold}

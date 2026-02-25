@@ -1,0 +1,11 @@
+{
+  "name": "Fool's Cup",
+  "short_name": "FoolsCup",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c8102e",
+  "icons": [
+    {"src": "logo.png", "sizes": "192x192", "type": "image/png"}
+  ]
+}
